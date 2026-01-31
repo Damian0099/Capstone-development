@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Landing Page</title>
+        <style>
+            body {
+                margin-left: 100px ;
+                font-family:sans-serif, Arial;
+                background-color: chartreuse;
+            }
+
+            aside {
+                width: 220px;
+                background-color: rgb(0, 0, 0);
+                color: azure;
+                padding:20px;
+                height:100vh;
+                position:fixed;
+                top:0;
+                left:0;
+                overflow-y:auto;
+            }
+
+            nav {
+                margin-bottom:30px;
+            }
+
+            nav ul {
+                list-style-type: none;
+                margin: 0;
+                padding: 0;
+            }
+
+            nav li {
+            margin: 12px 0;
+            }
+
+            nav li a {
+                text-decoration: none;
+                color:rgb(0, 0, 255);
+                display:block;
+                padding: 10px;
+                border-radius: 5px;
+            }
+
+            nav li a:hover {
+                background-color: rgb(228, 46, 14);
+                color: aliceblue;
+            }
+
+            .highlight {
+                background:rgba(253, 253, 107, 0.808) ;
+                color: rgb(55, 0, 255);
+                padding: 12px;
+                border-radius: 6px;
+                margin-bottom: 15px;
+                border-left: 5px solid rgb(255, 238, 0);
+                font-size:14px;
+            }
+
+            .highlight.green {
+                background:rgba(112, 253, 107, 0.808) ;
+                color: rgb(255, 0, 0);
+                border-left:5px solid rgb(0, 255, 0) ;
+            }
+
+            .highlight.blue {
+                background:rgba(107, 109, 253, 0.808) ;
+                color: rgb(255, 0, 0);
+                border-left:5px solid rgb(0, 38, 255) ;
+            }
+
+            main {
+                margin-left:150px ;
+                padding:50px;
+                text-align:center;
+            }
+
+            /* Paragraph styles */
+
+#football-information {
+
+display: none;
+
+background-color: #ffe6e6;
+
+color: #b30000;
+
+padding: 15px;
+
+border-radius: 8px;
+
+margin-top: 10px;
+
+}
+
+#lion-info {
+
+display: none;
+
+background-color: #e6ffe6;
+
+color: #006600;
+
+padding: 15px;
+
+border-radius: 8px;
+
+margin-top: 10px;
+
+}
+
+        </style>
+    </head>
+    <body>
+        <aside>
+            <nav>
+                <ul>
+                    <li><a href = "index.html"> Index </a></li>
+                </ul>
+            </nav>
+
+            <div class="highlight">
+                Did you know the fastest goal ever scored was in 1.8 seconds ⚽
+            </div>
+            <div class="highlight green">
+               Did you know cricket is over 400 years old 🏏
+            </div>
+            <div class="highlight blue">
+                Did you know Rugby was born from a rule-breaker 🏉
+            </div>
+        </aside>    
+        
+<main>
+        <h1>Sports</h1>
+        <p></p>
+        <p></p>
+
+        <img src="pwm-release_2023.jpg" width="300" height="200"/>
+        <br/>
+        <button onclick="Football();">Read more!</button>
+        <p id="Football information"></p>
+
+        <br><br><br>
+
+        <img src="9-pbks-vs-csk-770x433.avif" width="350" height="200" />
+        <br />
+        <button onclick="Cricket();">Read more!</button>
+        <p id="Cricket information"></p>
+        
+        <br><br><br>
+
+        <img src="images.jpeg" width="300" height="200" />
+        <br />
+        <button onclick="Rugby();">Read more!</button>
+        <p id="Rugby information"></p>
+
+        <br><br><br>
+
+        <img src="66ab9f7b41702cc9733d421f_081322_DerekBottomley039.jpg" width="300" height="200" />
+        <br />
+        <button onclick="Basketball();">Read more!</button>
+        <p id="Basketball information"></p>
+        
+
+    </main>   
+    
+    <script>
+        function Football() {
+            let para = document.getElementById("Football information");
+            para.style.display = "block";
+            para.innerHTML = "Football, also known as soccer, is the world's most popular sport, played and loved by millions of people across the globe.It is a team game where two sides of eleven players compete to score goals by getting the ball into the opposing team's net without using their hands or arms, except for the goalkeeper.The game requires skill, teamwork, and strategy, making it exciting to watch and play.Major tournaments like the FIFA World Cup and UEFA Champions League bring nations and fans together in celebration of the beautiful game."
+        }
+
+        function Cricket() {
+                let para = document.getElementById("Cricket information");
+                para.style.display = "block";
+                para.innerHTML = "Cricket is a popular bat-and-ball game played between two teams of eleven players. It is especially loved in countries like England, India, Australia, and Pakistan. The game is played on a large oval field with a rectangular pitch in the center, where bowlers deliver the ball to batsmen who try to score runs. Matches can range from short T20 games to long five-day Test matches. Cricket requires skill, patience, and strategy, and it brings fans together with its thrilling moments, teamwork, and sportsmanship."
+            }
+
+        function Rugby() {
+                let para = document.getElementById("Rugby information");
+                para.style.display = "block";
+                para.innerHTML = "Rugby is a fast-paced and physically demanding team sport played with an oval-shaped ball. Two teams compete to score points by carrying, passing, or kicking the ball to the opponent's goal area. It is known for its strength, teamwork, and strategic play. Players tackle opponents to stop their progress, making the game both intense and exciting. Originating in England, rugby has grown into a global sport with major competitions like the Rugby World Cup, where nations come together to celebrate skill, courage, and sportsmanship."
+            }
+            
+            function Basketball() {
+                    let para = document.getElementById("Basketball information");
+                    para.style.display = "block";
+                    para.innerHTML = "Basketball is a fast and exciting team sport played between two teams of five players. The goal is to score points by shooting a ball through the opponent's hoop, which is set high on a backboard. Players dribble, pass, and shoot while trying to defend against the other team. The game requires speed, skill, teamwork, and accuracy. Invented in the United States, basketball is now popular worldwide, with major leagues like the NBA inspiring millions of fans and players around the globe."
+                }
+            
+    </script>
+    </body>
+</html>

@@ -1,0 +1,62 @@
+ .pimg1 .pimg2 .pimg3 {
+    position:relative;
+    opacity:0.70;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+        .pimg1{
+            background-image: url(Landscape-blue-light-blur-mx.jpg);
+            min-height: 100%;
+        }
+                .pimg2 {
+                    background-image: url(luxury-elegant-gold-blue-background-v_1578206jpg!w700wp.webp);
+                    min-height: 400px;
+                }
+                        .pimg3 {
+                            background-image: url(water-366586_640.jpg);
+                            min-height: 400px;
+                            }
+
+    .section {
+        text-align:center;
+        padding: 50px 80px;
+    }
+
+    .section-light {
+        background-color: azure;
+        color: rgb(82, 60, 60);
+    }
+
+    .section-light {
+        background-color: rgb(25, 27, 27); 
+        color: rgb(177, 255, 249);
+        }
+
+        .ptext {
+            position: absolute;
+            top: 50%;
+            width:100%;
+            text-align:center;
+            color: black;
+            font-size: 27px;
+            letter-spacing: 8px;
+            text-transform: uppercase;
+        }
+
+        .ptext .border {
+            background-color: aqua;
+            color: crimson;
+            padding: 30px;
+        }
+
+        .ptext .border .trans {
+            background-color: transparent;
+        }
+
+        @media (max-width: 568px) {
+            .pimg1, .pimg2, .pimg3 {background-attachment: scroll;}
+        }
+
